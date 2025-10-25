@@ -91,6 +91,8 @@ En mode forensics, l'analyse est **lecture seule** par défaut.
 - --
 
 
+# 🚀 Requis : Droits administrateur
+
 ## Compilation
 
 ### Prérequis
@@ -110,8 +112,6 @@ cl.exe /EHsc /W4 /O2 /DUNICODE WFPFilterInspector.cpp /link fwpuclnt.lib comctl3
 
 - --
 
-
-# 🚀 Requis : Droits administrateur
 
 ## 🚀 Utilisation
 
@@ -434,6 +434,14 @@ Outil 12/15 - WFPFilterInspector v1.0
 **Dernière Mise à Jour**: 2025-10-20
 **Compatibilité**: Windows 7+ (WFP disponible depuis Vista)
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 ---
 

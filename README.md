@@ -1,6 +1,8 @@
 # 🚀 WFPFilterInspector
 
 
+# 🚀 Requis : Droits administrateur
+
 ## Vue d'Ensemble
 
 **WFPFilterInspector** est un outil forensics avancé pour l'énumération et l'analyse des filtres **Windows Filtering Platform (WFP)**. Cet outil permet de détecter les rootkits réseau, les hijacks de priorité de filtrage et les modifications suspectes du firewall Windows.
@@ -18,8 +20,6 @@
 
 - --
 
-
-# 🚀 Requis : Droits administrateur
 
 ## ✨ Fonctionnalités
 
@@ -434,6 +434,14 @@ Outil 12/15 - WFPFilterInspector v1.0
 **Dernière Mise à Jour**: 2025-10-20
 **Compatibilité**: Windows 7+ (WFP disponible depuis Vista)
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
